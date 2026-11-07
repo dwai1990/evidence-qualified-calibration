@@ -1,0 +1,12 @@
+Domain,Synthetic definition,Role,Outcome-free scaffold df candidate
+OVERALL,Eligible synthetic population records,Primary,48
+Female,Eligible and female,Primary,48
+Male,Eligible and not female,Primary,48
+Mexican American,"Eligible, synthetic race category 1",Primary,43
+Non-Hispanic Black,"Eligible, synthetic race category 2",Primary,46
+Non-Hispanic White,"Eligible, synthetic race category 3",Primary,48
+Other Hispanic,"Eligible, synthetic race category 4",Primary,46
+Other Race including multiracial,"Eligible, synthetic race category 5",Primary,46
+CC,Eligible and synthetic predictor-complete indicator,Primary,48
+RARE_DISPERSED,Eligible with independent probability 0.005,Diagnostic,not a qualification domain
+RARE_CONCENTRATED,Eligible in selected PSUs with probability 0.10,Diagnostic,not a qualification domain

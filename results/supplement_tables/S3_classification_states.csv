@@ -1,0 +1,5 @@
+State,Definition
+Within target,MC interval wholly inside target
+Unresolved,MC interval overlaps target without containment
+Contradicted,MC interval disjoint from target
+Undefined,Required interval not computable

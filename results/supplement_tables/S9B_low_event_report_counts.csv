@@ -1,0 +1,10 @@
+Domain,S0,S1,S2,S3,Recorded exclusion mechanism
+OVERALL,"3,000","3,000","3,000","3,000",None observed
+Female,"3,000","3,000","3,000","3,000",None observed
+Male,"3,000","3,000","3,000","3,000",None observed
+Mexican American,"3,000","2,986","2,462",104,Cycle-level observed event counts after censoring
+Non-Hispanic Black,"3,000","3,000","3,000","2,689",Cycle-level observed event counts after censoring
+Non-Hispanic White,"3,000","3,000","3,000","3,000",None observed
+Other Hispanic,"3,000","2,947","1,883",3,Cycle-level observed event counts after censoring
+Other Race including multiracial,"3,000","2,888","1,522",7,Cycle-level observed event counts after censoring
+CC,"3,000","3,000","3,000","3,000",None observed

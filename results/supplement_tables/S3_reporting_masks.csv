@@ -1,0 +1,5 @@
+Mask,Base requirement,Minimum df,Minimum observed events in every cycle,Minimum Kish size in each branch/cycle
+S0,Structural/numerical validity only,0,0,0
+S1,Regular interval plus support rules,8,5,20
+S2,Regular interval plus support rules,15,10,40
+S3,Regular interval plus support rules,20,20,60

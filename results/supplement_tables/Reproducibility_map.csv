@@ -1,0 +1,11 @@
+Component,Artifact description,Role
+Finite-population generator,Finite-population generation code,Population/profile/event/score/truth construction
+Sampler/censoring,Sampling and censoring code,"Two-stage sample, weights, censoring"
+Estimator,Estimator implementation,"Product-limit, influence, covariance, intervals"
+Prespecified evaluation,Prespecified evaluation code,"Domains, masks, tasks, support calculations"
+Operating-characteristic metrics,Operating-characteristic metric code,"q/c/B/A intervals, classification, selection"
+Scenario configuration,Scenario configuration file,22 prespecified scenario definitions
+Truth ledger,Scenario-domain truth ledger,All scenario-domain truths
+Original results,Original operating-characteristic result files,"Adjudication, q/c/B/A, classifications"
+Post-hoc analysis,Post hoc descriptive analysis outputs,"Pairing, interval-width, miss-direction, and low-event subset summaries"
+Prespecification record,Prespecification record (SHA-256 8cf911fe3d21c69fea5e628bdd815a74131c368d0b922130737bb510973e51dc),30 September 2026 prespecification identity

@@ -1,0 +1,7 @@
+"metric","value"
+"schema","G3_CROSSRUN_PUBLICATION_R6"
+"payload_manifest_sha256","efd59f1656606770495189fa8309bc4620fd04bb67cf0223c5b149d4a0b4af98"
+"archive_name","G3_CROSSRUN_SUPPORT_CALIBRATION_RETURN.tar.gz"
+"archive_sha256","e1f000058e07232fdb990f4bb91f2abc6ef643135b154fc1a2cd4c8eb363d688"
+"collector_script_sha256","e323bd6521a2fa002951d0af38ba1d6b208c2842eda02b8e3421a2ea0d0ec1f3"
+"authoritative_only_after_atomic_directory_rename","TRUE"

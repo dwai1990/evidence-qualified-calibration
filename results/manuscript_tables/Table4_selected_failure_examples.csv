@@ -1,0 +1,5 @@
+Scenario,Domain,Quantity,Mask,Reported,q (marginal 95% MC interval),c (marginal 95% MC interval),Interpretation
+CORE_K6_C35_TP04,Mexican American,CW,S0–S3,"3,000/3,000",1.0000 (0.9988–1.0000),0.9267 (0.9167–0.9357),c contradicted; B=−0.0264; A=0.9815
+CORE_K6_C35_TZERO,Other Hispanic,Δ,S0–S3,"3,000/3,000",1.0000 (0.9988–1.0000),0.9283 (0.9185–0.9373),c contradicted; B=−0.0272; A=0.9668
+STRESS_LOW_EVENT,Other Hispanic,CW,S0,"3,000/3,000",1.0000 (0.9988–1.0000),0.9173 (0.9069–0.9269),c contradicted
+STRESS_LOW_EVENT,Other Hispanic,CW,S2,"1,883/3,000",0.6277 (0.6101–0.6450),0.9527 (0.9422–0.9619),q and B contradicted; c unresolved; B=0.2476

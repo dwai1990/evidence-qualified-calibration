@@ -1,0 +1,14 @@
+Metric,Domain,Quantity,Mask,Reported repetitions
+B,Mexican American,CE,S3,104
+B,Mexican American,CW,S3,104
+B,Other Hispanic,CE,S2,"1,883"
+B,Other Hispanic,CE,S3,3
+B,Other Hispanic,CW,S2,"1,883"
+B,Other Hispanic,CW,S3,3
+B,Other Race including multiracial,CE,S2,"1,522"
+B,Other Race including multiracial,CE,S3,7
+B,Other Race including multiracial,CW,S2,"1,522"
+B,Other Race including multiracial,CW,S3,7
+A,Mexican American,CE,S3,104
+A,Other Hispanic,CE,S2,"1,883"
+A,Other Hispanic,CE,S3,3

@@ -1,0 +1,23 @@
+Scenario code,Scenario type / modification,Event family,κ,Censoring opportunity,τ,c0,Qualification role
+CORE_K2_C00_TM04,Core factorial,base,2,0.00,-0.04,0.010,Primary qualification
+CORE_K2_C00_TZERO,Core factorial,base,2,0.00,0.00,0.010,Primary qualification
+CORE_K2_C00_TP04,Core factorial,base,2,0.00,0.04,0.010,Primary qualification
+CORE_K2_C15_TM04,Core factorial,base,2,0.15,-0.04,0.010,Primary qualification
+CORE_K2_C15_TZERO,Core factorial,base,2,0.15,0.00,0.010,Primary qualification
+CORE_K2_C15_TP04,Core factorial,base,2,0.15,0.04,0.010,Primary qualification
+CORE_K2_C35_TM04,Core factorial,base,2,0.35,-0.04,0.010,Primary qualification
+CORE_K2_C35_TZERO,Core factorial,base,2,0.35,0.00,0.010,Primary qualification
+CORE_K2_C35_TP04,Core factorial,base,2,0.35,0.04,0.010,Primary qualification
+CORE_K6_C00_TM04,Core factorial,base,6,0.00,-0.04,0.010,Primary qualification
+CORE_K6_C00_TZERO,Core factorial,base,6,0.00,0.00,0.010,Primary qualification
+CORE_K6_C00_TP04,Core factorial,base,6,0.00,0.04,0.010,Primary qualification
+CORE_K6_C15_TM04,Core factorial,base,6,0.15,-0.04,0.010,Primary qualification
+CORE_K6_C15_TZERO,Core factorial,base,6,0.15,0.00,0.010,Primary qualification
+CORE_K6_C15_TP04,Core factorial,base,6,0.15,0.04,0.010,Primary qualification
+CORE_K6_C35_TM04,Core factorial,base,6,0.35,-0.04,0.010,Primary qualification
+CORE_K6_C35_TZERO,Core factorial,base,6,0.35,0.00,0.010,Primary qualification
+CORE_K6_C35_TP04,Core factorial,base,6,0.35,0.04,0.010,Primary qualification
+STRESS_EXTREME_SCORE,Extreme-score: selected scores set to 0.99/0.01,base,6,0.15,0.00,0.010,Primary qualification
+STRESS_INFORMATIVE_CENSOR,Informative censoring: expit{logit(cycle opportunity)+1.5x},base,6,0.15,0.00,0.010,Diagnostic only
+STRESS_LOW_EVENT,Low-event family,low,6,0.35,0.00,0.002,Primary qualification
+STRESS_RESIDUAL_CLUSTER,Residual-cluster: +0.03 PSU-sign score shift,base,6,0.15,0.00,0.010,Primary qualification

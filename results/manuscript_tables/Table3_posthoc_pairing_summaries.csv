@@ -1,0 +1,4 @@
+Cell group,Cells,"Empirical correlation, median","Estimated paired/independence SE ratio, median","Empirical paired Δ coverage, median","Empirical counterfactual coverage, median"
+All primary cells,189,0.7101,0.5745,0.9470,0.9997
+K2 settings,81,0.9421,0.2435,0.9483,1.0000
+K6/stress settings,108,0.6997,0.5847,0.9460,0.9987

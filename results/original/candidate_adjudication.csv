@@ -1,0 +1,5 @@
+"candidate","comparisons","within_target","unresolved","contradicted","undefined","provisionally_eligible"
+"S0",2268,1861,399,8,0,FALSE
+"S1",2268,1858,400,10,0,FALSE
+"S2",2268,1845,404,19,0,FALSE
+"S3",2268,1830,411,27,0,FALSE

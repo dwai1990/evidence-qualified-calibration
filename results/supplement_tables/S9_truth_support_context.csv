@@ -1,0 +1,7 @@
+Component,Value,Role,Available support descriptor,Limitation
+Overall finite-population truth,"22 scenario-level CW*, CE*, Δ* rows in Table S7",Truth,Deterministic finite-population enumeration,Full 242-row scenario-domain ledger retained separately
+Eligible finite population,"3,397,334 records",Denominator,Fixed before sampling,Domain-specific N varies
+Full-design sample,"29,423 records per repetition",Sampling scaffold,Exactly fixed by nh and mh,Eligible/domain sample counts vary
+Ordinary domain df candidates,Overall/sex/CC/NHW 48; Mexican American 43; NH Black/Other Hispanic/Other Race 46,Design-support context,Outcome-free scaffold J−H candidates,Per-repetition represented J−H may vary
+Core failure support,df minima 38/40; cycle-event minima 22/23; Kish minima 73.924/62.029,Observed support,Both core cells exceeded S3 in all repetitions,Does not identify failure mechanism
+Low-event expected counts,Not available as a prespecified design table,Supplementary support context,Observed report counts are shown in Table S9B,Expected counts were not part of the prespecified design summary
