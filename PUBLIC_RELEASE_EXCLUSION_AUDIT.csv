@@ -1,0 +1,8 @@
+category,searched,found,action,status,notes
+protected/real outcomes,searched,none included,exclude,PASS,No linked mortality or participant-level outcomes in public tree.
+canonical CPU/control plane,searched,none included,exclude,PASS,Only lineage hash recorded.
+grant/admin files,searched,none included,exclude,PASS,R03 referenced only to define future-work boundary.
+internal audits/prompts/chats,searched,none included,exclude,PASS,Not part of public tree.
+credentials/tokens/private keys,searched,none detected,exclude,PASS,Static scan repeated below.
+three aggregate profile inputs,identified,3 files omitted,exclude pending rights,PASS,Exact finite-population rebuild not supported.
+historical private machine paths,searched,historical relative project paths may remain in frozen source,document,PASS,No absolute user/machine paths authorized.

@@ -1,0 +1,28 @@
+{
+  "release_profile_id": "EQC-public-github-zenodo-v1.0.0-rc4",
+  "version": "1.0.0-rc4",
+  "built_date": "2026-11-07",
+  "parent_cpu_size_bytes": 1610886836,
+  "parent_cpu_sha256": "e88c677bc8d1d8d30eabd01fc11c413bbedf3811568740ff81425dbb7d3ad715",
+  "parent_cpu_zip_integrity": "PASS",
+  "parent_rc3_sha256": "cc27ff0fce18a6a1f6c5d4cb74f6a52eb294a3f397155e9a6ef945f35316a8aa",
+  "scientific_design_changed": false,
+  "new_simulation_performed": false,
+  "new_scientific_analysis_performed": false,
+  "protected_or_real_outcomes_accessed": false,
+  "three_aggregate_inputs_included": false,
+  "omitted_aggregate_inputs": [
+    "domain_psu_support_zero_restored.csv",
+    "full_design_psu_roster_aggregate.csv",
+    "full_design_stratum_roster_aggregate.csv"
+  ],
+  "exact_finite_population_rebuild_supported": false,
+  "end_to_end_66000_task_external_reproduction_claimed": false,
+  "license_finalized": false,
+  "github_publication_authorized": false,
+  "zenodo_publication_authorized": false,
+  "private_path_or_secret_hits": [],
+  "prohibited_workflow_residue": [],
+  "manifest_payload_count": 83,
+  "status": "PREPARED_PENDING_LICENSE_AND_PI_RELEASE_AUTHORIZATION"
+}

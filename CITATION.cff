@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and the archived release DOI once available."
+title: "Evidence-Qualified Calibration of Survival Predictions in Complex Surveys"
+type: software
+authors:
+  - family-names: Mukhopadhyay
+    given-names: Dwaipayan
+    orcid: "https://orcid.org/0009-0000-3103-4164"
+    affiliation: "Department of Epidemiology and Biostatistics, School of Public Health, University of Nevada, Las Vegas"
+version: "1.0.0-rc4"

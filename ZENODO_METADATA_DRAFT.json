@@ -1,0 +1,28 @@
+{
+  "title": "Evidence-Qualified Calibration of Survival Predictions in Complex Surveys",
+  "creators": [
+    {
+      "name": "Mukhopadhyay, Dwaipayan",
+      "orcid": "0009-0000-3103-4164",
+      "affiliation": "Department of Epidemiology and Biostatistics, School of Public Health, University of Nevada, Las Vegas"
+    }
+  ],
+  "description": "Code, configuration, deterministic truths, machine-readable result summaries, figures, and reproducibility documentation supporting a prespecified simulation study of survey-weighted versus equal-record 60-month mean calibration of survival predictions in complex surveys.",
+  "keywords": [
+    "survival analysis",
+    "calibration",
+    "complex surveys",
+    "survey weighting",
+    "simulation study",
+    "reproducible research",
+    "biostatistics",
+    "prediction models",
+    "Monte Carlo",
+    "R"
+  ],
+  "version": "1.0.0-rc4",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": null,
+  "notes": "Release candidate only. Final license, GitHub URL, and Zenodo DOI are intentionally unset. Three outcome-free aggregate profile inputs are omitted pending redistribution clearance; exact finite-population reconstruction is therefore not supported."
+}
