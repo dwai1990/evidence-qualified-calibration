@@ -1,8 +1,8 @@
 # Zenodo release checklist
 
-- [ ] Final code/documentation licensing authority confirmed.
-- [ ] Three omitted aggregate inputs disposition confirmed.
-- [ ] GitHub repository created and public-release tree verified.
+- [X] Final code/documentation licensing authority confirmed.
+- [X] Three omitted aggregate inputs disposition confirmed.
+- [X] GitHub repository created and public-release tree verified.
 - [ ] GitHub repository connected to Zenodo.
 - [ ] Final tag is `v1.0.0` (not rc4).
 - [ ] GitHub release published.
