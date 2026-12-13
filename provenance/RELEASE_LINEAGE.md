@@ -3,13 +3,23 @@
 Authoritative internal parent CPU:
 - size: 1,610,886,836 bytes
 - SHA-256: `e88c677bc8d1d8d30eabd01fc11c413bbedf3811568740ff81425dbb7d3ad715`
-- independently reassembled from seven uploaded parts for this release build; ZIP integrity passed.
+- independently reassembled from seven uploaded parts for the release build; ZIP integrity passed.
 
 Previously independently verified public candidate:
 - logical version: v1.0.0-rc3
 - SHA-256: `cc27ff0fce18a6a1f6c5d4cb74f6a52eb294a3f397155e9a6ef945f35316a8aa`
 - recorded checks: ZIP integrity PASS; public view sanitized; manifest/checksum reconciliation passed.
 
-Current descendant:
+Audited publication release candidate:
 - logical version: v1.0.0-rc4
-- purpose: synchronize the public view to the finalized 0.9H manuscript / 0.9G supplement and current publication-facing figures/tables without changing scientific results.
+- ZIP SHA-256: `ab140716cc968b8bd6ba2432c64b757a7409c9cc2c4d5c4f40fbe46652e24160`
+- purpose: synchronized the public view to the finalized publication-facing manuscript/supplement state without changing scientific results.
+- the GitHub tree was independently confirmed byte-identical to rc4 at the file level before final release-metadata promotion.
+
+Final public-release descendant:
+- logical version: v1.0.0
+- repository: `https://github.com/dwai1990/evidence-qualified-calibration`
+- final metadata/licensing promotion date: 2026-12-13
+- changes from rc4 are limited to release metadata, licensing, authorization/checklist status, and release-lineage bookkeeping.
+- all scientific source, configuration, truths, results, figures, supplement artifacts, and reproducibility materials remain byte-identical to rc4.
+- final GitHub tag and Zenodo DOI had not yet been created at the time of this static validation.
