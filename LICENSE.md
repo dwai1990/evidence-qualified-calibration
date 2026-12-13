@@ -1,10 +1,23 @@
-# License pending final rights confirmation
+# Licensing
 
-No blanket repository license is assigned in this release candidate.
+Unless a file states otherwise:
 
-Recommended final policy, subject to PI/institutional rights confirmation:
-- PI-authored software code: MIT License;
-- PI-authored documentation and machine-readable result summaries: CC BY 4.0;
-- any preserved vendor/reference material: retain its applicable original rights or exclude it if rights cannot be confirmed.
+- software source code in this repository is licensed under the MIT License;
+- documentation, figures, configuration files, and machine-readable result summaries are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0);
+- any third-party or preserved reference material remains subject to its original rights and terms.
 
-The repository must not be tagged as final `v1.0.0` or deposited to Zenodo with a definitive license until this review is closed.
+## MIT License
+
+Copyright (c) 2026 Dwaipayan Mukhopadhyay
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## CC BY 4.0
+
+Documentation, figures, configuration files, and machine-readable result summaries are licensed under the Creative Commons Attribution 4.0 International License:
+
+https://creativecommons.org/licenses/by/4.0/
