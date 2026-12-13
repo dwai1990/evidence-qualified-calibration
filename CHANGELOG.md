@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.0 — 2026-12-13
+- promoted the audited v1.0.0-rc4 release candidate to final public release;
+- finalized repository licensing and GitHub/Zenodo metadata;
+- confirmed public repository identity as `dwai1990/evidence-qualified-calibration`;
+- retained the three omitted aggregate inputs and existing reproducibility limitations;
+- no scientific source, simulation, results, estimands, classifications, or conclusions changed.
+
 ## v1.0.0-rc4 — 2026-11-07
 - synchronized the public release candidate to manuscript 0.9H and supplement 0.9G;
 - replaced publication-facing supplement/figures with current versions;
