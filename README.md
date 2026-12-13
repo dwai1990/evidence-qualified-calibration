@@ -55,6 +55,8 @@ The historical project did not depend on the R `survey` package.
 
 ## Release status
 
-This is **v1.0.0-rc4**, a publication release candidate. The scientific payload is frozen. Public licensing/redistribution authority remains the only release-level item to close before the `v1.0.0` GitHub tag and Zenodo archive.
+This is **v1.0.0**, the public reproducibility release supporting the manuscript. The scientific payload is frozen. Licensing/redistribution review has been completed.
+
+Three outcome-free aggregate profile inputs remain intentionally omitted; exact finite-population reconstruction is therefore not supported.
 
 The canonical internal CPU remains authoritative and is not part of this repository.
