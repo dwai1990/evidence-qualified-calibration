@@ -20,9 +20,8 @@
     "Monte Carlo",
     "R"
   ],
-  "version": "1.0.0-rc4",
+  "version": "1.0.0",
   "upload_type": "software",
   "access_right": "open",
-  "license": null,
-  "notes": "Release candidate only. Final license, GitHub URL, and Zenodo DOI are intentionally unset. Three outcome-free aggregate profile inputs are omitted pending redistribution clearance; exact finite-population reconstruction is therefore not supported."
+  "notes": "Software code is licensed under MIT; documentation, figures, configuration files, and machine-readable result summaries are licensed under CC BY 4.0. Three outcome-free aggregate profile inputs remain intentionally omitted; exact finite-population reconstruction is therefore not supported."
 }
