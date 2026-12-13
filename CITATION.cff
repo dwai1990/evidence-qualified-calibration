@@ -7,4 +7,6 @@ authors:
     given-names: Dwaipayan
     orcid: "https://orcid.org/0009-0000-3103-4164"
     affiliation: "Department of Epidemiology and Biostatistics, School of Public Health, University of Nevada, Las Vegas"
-version: "1.0.0-rc4"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/dwai1990/evidence-qualified-calibration"
