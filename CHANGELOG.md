@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1 — 2026-12-13
+- corrected Figure 1 rendering so the direct paired-variance expression and covariance identity are clearly separated and no longer overlap;
+- refreshed release metadata, lineage, manifest, checksums, and validation bookkeeping for the patch release;
+- no scientific source, simulation, results, truths, estimands, classifications, supplement content, or conclusions changed.
+
 ## v1.0.0 — 2026-12-13
 - promoted the audited v1.0.0-rc4 release candidate to final public release;
 - finalized repository licensing and GitHub/Zenodo metadata;

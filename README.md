@@ -55,8 +55,10 @@ The historical project did not depend on the R `survey` package.
 
 ## Release status
 
-This is **v1.0.0**, the public reproducibility release supporting the manuscript. The scientific payload is frozen. Licensing and redistribution review has been completed.
+This is **v1.0.1**, a rendering-only patch release supporting the manuscript. The scientific payload is frozen. Version 1.0.1 corrects the layout of Figure 1 so that the direct-variance and covariance-identity expressions are clearly separated; no scientific source, results, estimands, classifications, or conclusions changed. Licensing and redistribution review has been completed.
 
 Three outcome-free aggregate profile inputs remain intentionally omitted; exact finite-population reconstruction is therefore not supported.
+
+Archived releases are available through Zenodo at **https://doi.org/10.5281/zenodo.25169192** (all versions).
 
 The canonical internal CPU remains authoritative and is not part of this repository.
