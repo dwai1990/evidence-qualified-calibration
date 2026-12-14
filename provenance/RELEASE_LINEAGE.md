@@ -22,4 +22,13 @@ Final public-release descendant:
 - final metadata/licensing promotion date: 2026-12-13
 - changes from rc4 are limited to release metadata, licensing, authorization/checklist status, and release-lineage bookkeeping.
 - all scientific source, configuration, truths, results, figures, supplement artifacts, and reproducibility materials remain byte-identical to rc4.
-- final GitHub tag and Zenodo DOI had not yet been created at the time of this static validation.
+- GitHub tag `v1.0.0` was subsequently published as an immutable release at commit `637da7b`.
+- Zenodo version DOI: `10.5281/zenodo.25169193`; all-versions DOI: `10.5281/zenodo.25169192`.
+
+
+Rendering-only patch descendant:
+- logical version: v1.0.1
+- date prepared: 2026-12-13
+- purpose: correct Figure 1 layout so the direct paired-variance expression and covariance identity are clearly separated.
+- scientific source, configuration, truths, results, estimands, masks, targets, classifications, technical supplement, and conclusions are unchanged from v1.0.0.
+- the patch requires fresh manifest/checksum/static validation before tagging and Zenodo archival.
